@@ -1,6 +1,6 @@
 # RetroAmp
 
-A tiny, lightweight music player for **Mac** and **Windows**, with the look and feel of a classic late-90s desktop player.
+A tiny, lightweight music player for **Mac** and **Windows**, with a compact player, equalizer and playlist layout in a modern dark style.
 
 - Plays MP3, WAV, AIFF, M4A/AAC, ALAC and FLAC (Windows also plays OGG and Opus)
 - Make as many playlists as you like: add songs, drag to reorder, rename, delete
@@ -28,8 +28,10 @@ Get the latest version from the **[Releases](../../releases/latest)** page:
 The EXE runs on its own, with no installer. Windows may show a blue **"Windows protected your PC"** screen, because the app isn't signed. Click **More info → Run anyway**.
 
 ## Using it
-- Click **ADD** or drag songs and folders into the playlist.
-- **NEW / REN / DEL** create, rename and delete playlists.
+- Click **+** next to the playlist name, or drag songs and folders into the playlist.
+- Click the playlist name to switch playlists or to create, rename and delete them.
+- The magnifying glass searches the playlist; **⋯** has sorting, removing and M3U export.
+- The sliders icon at the top opens the sound settings: on/off, presets, gain, balance and a 10-band equalizer.
 - Double-click a song to play it. Right-click a song to rename it or remove it.
 - **Space** plays and pauses. ⌘← / ⌘→ (Ctrl on Windows) go to the previous and next song.
 
