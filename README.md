@@ -40,4 +40,4 @@ The source is attached to each release as `RetroAmp-x.y.z-source.zip`.
 - **Mac:** `./build.sh` (needs Xcode command-line tools), then `./make_dmg.sh`
 - **Windows build:** `./build_windows.sh` (needs Node.js; uses Electron)
 
-Built with the help of [Claude](https://claude.ai). Inspired by the classic skinned media players of the late 90s; not affiliated with any of them.
+Built with the help of [Claude](https://claude.ai).
