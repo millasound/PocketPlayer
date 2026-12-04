@@ -1,6 +1,6 @@
-# RetroAmp
+# PocketPlayer
 
-A tiny, lightweight music player for **Mac** and **Windows**, with a compact player, equalizer and playlist layout in a modern dark style.
+A tiny, pocket-sized music player for **Mac** and **Windows**: one compact dark window with a player, an equalizer and your playlists.
 
 - Plays MP3, WAV, AIFF, M4A/AAC, ALAC and FLAC (Windows also plays OGG and Opus)
 - Make as many playlists as you like: add songs, drag to reorder, rename, delete
@@ -16,11 +16,11 @@ Get the latest version from the **[Releases](../../releases/latest)** page:
 
 | Computer | File |
 |---|---|
-| Mac (Apple Silicon and Intel, macOS 15 or newer) | `RetroAmp-x.y.z-Mac.dmg` |
-| Windows 10/11 (64-bit) | `RetroAmp-x.y.z-Windows.exe` |
+| Mac (Apple Silicon and Intel, macOS 15 or newer) | `PocketPlayer-x.y.z-Mac.dmg` |
+| Windows 10/11 (64-bit) | `PocketPlayer-x.y.z-Windows.exe` |
 
 ### Mac install
-1. Open the DMG and drag **RetroAmp** into **Applications**.
+1. Open the DMG and drag **PocketPlayer** into **Applications**.
 2. Open it once. macOS will say it can't be opened, because the app isn't from the App Store.
 3. Go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
 
@@ -36,7 +36,7 @@ The EXE runs on its own, with no installer. Windows may show a blue **"Windows p
 - **Space** plays and pauses. ⌘← / ⌘→ (Ctrl on Windows) go to the previous and next song.
 
 ## Building from source
-The source is attached to each release as `RetroAmp-x.y.z-source.zip`.
+The source is attached to each release as `PocketPlayer-x.y.z-source.zip`.
 - **Mac:** `./build.sh` (needs Xcode command-line tools), then `./make_dmg.sh`
 - **Windows build:** `./build_windows.sh` (needs Node.js; uses Electron)
 
