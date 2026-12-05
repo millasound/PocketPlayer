@@ -9,6 +9,7 @@ A tiny, pocket-sized music player for **Mac** and **Windows**: one compact dark 
 - Volume, left/right balance, shuffle and repeat
 - Small player by default, or a big view with the playlist beside the player
 - Skip back or ahead 10 seconds; hover the seek bar to see the time
+- Mix songs on your computer with links to songs on Dropbox, Google Drive or OneDrive
 - Space bar plays and pauses
 - Your playlists are saved automatically
 
@@ -38,6 +39,7 @@ The EXE runs on its own, with no installer. Windows may show a blue **"Windows p
 - The expand button at the top (⌃⌘F on Mac, F11 on Windows) opens the big view: player on the left, playlist on the right with format, size and length, and a full-width seek bar. Click it again for the small player.
 - **↺10 / ↻10** skip back or ahead 10 seconds; so do the **← / →** arrow keys.
 - Hover over the seek bar to see the time at that spot.
+- **+ → Add Link…** adds a song from a share link (Dropbox, Google Drive, OneDrive, or any direct link to an MP3, WAV or similar file). It's named after the file, you can rename it, and it's saved on your computer after the first play so the equalizer works. If the file is deleted or unshared, the song turns red and PocketPlayer offers to remove it. Music sites like SoundCloud or Spotify aren't supported.
 - **Space** plays and pauses. ⌘← / ⌘→ (Ctrl on Windows) go to the previous and next song.
 
 ## Building from source
