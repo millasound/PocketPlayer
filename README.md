@@ -2,6 +2,14 @@
 
 A tiny, pocket-sized music player for **Mac** and **Windows**: one compact dark window with a player, an equalizer and your playlists.
 
+<p align="center">
+  <img src="screenshots/pocketplayer.png" width="300" alt="PocketPlayer, the small player with the sound panel and a playlist">
+</p>
+<p align="center">
+  <img src="screenshots/pocketplayer-big-view.png" width="760" alt="PocketPlayer big view: player on the left, playlist with format, size and length on the right">
+  <br><sub>The big view</sub>
+</p>
+
 - Plays MP3, WAV, AIFF, M4A/AAC, ALAC and FLAC (Windows also plays OGG and Opus)
 - Make as many playlists as you like: add songs, drag to reorder, rename, delete
 - Rename songs inside the app without touching the files on disk
