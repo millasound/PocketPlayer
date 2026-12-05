@@ -7,6 +7,8 @@ A tiny, pocket-sized music player for **Mac** and **Windows**: one compact dark 
 - Rename songs inside the app without touching the files on disk
 - 10-band equalizer with presets, plus a live spectrum display
 - Volume, left/right balance, shuffle and repeat
+- Small player by default, or a big view with the playlist beside the player
+- Skip back or ahead 10 seconds; hover the seek bar to see the time
 - Space bar plays and pauses
 - Your playlists are saved automatically
 
@@ -33,6 +35,9 @@ The EXE runs on its own, with no installer. Windows may show a blue **"Windows p
 - The magnifying glass searches the playlist; **⋯** has sorting, removing and M3U export.
 - The sliders icon at the top opens the sound settings: on/off, presets, gain, balance and a 10-band equalizer.
 - Double-click a song to play it. Right-click a song to rename it or remove it.
+- The expand button at the top (⌃⌘F on Mac, F11 on Windows) opens the big view: player on the left, playlist on the right with format, size and length, and a full-width seek bar. Click it again for the small player.
+- **↺10 / ↻10** skip back or ahead 10 seconds; so do the **← / →** arrow keys.
+- Hover over the seek bar to see the time at that spot.
 - **Space** plays and pauses. ⌘← / ⌘→ (Ctrl on Windows) go to the previous and next song.
 
 ## Building from source
