@@ -31,9 +31,11 @@ Get the latest version from the **[Releases](../../releases/latest)** page:
 | Windows 10/11 (64-bit) | `PocketPlayer-x.y.z-Windows.exe` |
 
 ### Mac install
-1. Open the DMG and drag **PocketPlayer** into **Applications**.
-2. Open it once. macOS will say it can't be opened, because the app isn't from the App Store.
+1. Open the DMG. In the window that appears, **drag PocketPlayer onto the Applications folder**.
+   Don't double-click PocketPlayer inside the DMG window: it has to be copied to Applications first.
+2. Open **PocketPlayer** from your **Applications** folder. macOS will say it can't be opened, because the app isn't from the App Store.
 3. Go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
+4. You can eject the PocketPlayer disk (and delete the DMG) afterwards.
 
 ### Windows
 The EXE runs on its own, with no installer. Windows may show a blue **"Windows protected your PC"** screen, because the app isn't signed. Click **More info → Run anyway**.
