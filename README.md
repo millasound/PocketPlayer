@@ -57,11 +57,13 @@ Good to know:
 - **Dropbox asks you to sign in once.** Your web browser opens; click **Allow**. PocketPlayer can only read your files, never change or delete them. To sign out, use **⋯ → Sign Out of Dropbox**.
 - **Google Drive needs no sign-in**, but the folder must be shared as **Anyone with the link**.
 - **Added songs to the folder?** Open that playlist and choose **⋯ → Refresh from Dropbox** (or **Refresh from Google Drive**). New songs are added, deleted ones are taken out, and any songs you renamed keep their names.
+- **Imported too much?** Open any of the playlists a link made and choose **Remove All Playlists from This Link…** in the playlist name menu: every playlist from that link goes in one step. Your music in Dropbox or Google Drive is not touched.
 - The equalizer, skipping ahead and everything else work the same as with songs on your computer.
 
 ## Using it
 - Click **+** next to the playlist name, or drag songs and folders into the playlist.
 - Click the playlist name to switch playlists or to create, rename and delete them.
+- To delete many playlists at once, choose **Delete Playlists…** in that menu: tick the ones to delete (the search box and **Select All** help with long lists) and click **Delete**.
 - The magnifying glass searches the playlist; **⋯** has sorting, removing and M3U export.
 - The sliders icon at the top opens the sound settings: on/off, presets, gain, balance and a 10-band equalizer.
 - Double-click a song to play it. Right-click a song to rename it or remove it.
