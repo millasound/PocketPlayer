@@ -17,6 +17,7 @@ A tiny, pocket-sized music player for **Mac** and **Windows**: one compact dark 
 - Volume, left/right balance, shuffle and repeat
 - Small player by default, or a big view with the playlist beside the player
 - Skip back or ahead 10 seconds; hover the seek bar to see the time
+- **New in 1.6:** play your music straight from **Dropbox** or **Google Drive**: paste a folder link and every folder becomes a playlist. Nothing is downloaded to your computer
 - Mix songs on your computer with links to songs on Dropbox, Google Drive or OneDrive
 - Space bar plays and pauses
 - Your playlists are saved automatically
@@ -40,6 +41,24 @@ Get the latest version from the **[Releases](../../releases/latest)** page:
 ### Windows
 The EXE runs on its own, with no installer. Windows may show a blue **"Windows protected your PC"** screen, because the app isn't signed. Click **More info → Run anyway**.
 
+## Play music from Dropbox or Google Drive
+
+Keep your music in the cloud and play it in PocketPlayer, without filling up your computer.
+
+1. Copy the link to a music folder:
+   - **Dropbox:** right-click the folder → **Copy link**.
+   - **Google Drive:** right-click the folder → **Share** → set **General access** to **Anyone with the link** → **Copy link**.
+2. In PocketPlayer, click **+ → Add Link…**, paste the link and click **Add**.
+3. Every folder that has songs becomes its own playlist, named after the folder, including the folders inside it.
+   For example, a "My Music" folder with "Album 1" and "Album 2" inside gives you an "Album 1" playlist and an "Album 2" playlist.
+
+Good to know:
+- **Songs stream.** They start playing in a few seconds and nothing is saved on your computer. You need an internet connection to play them.
+- **Dropbox asks you to sign in once.** Your web browser opens; click **Allow**. PocketPlayer can only read your files, never change or delete them. To sign out, use **⋯ → Sign Out of Dropbox**.
+- **Google Drive needs no sign-in**, but the folder must be shared as **Anyone with the link**.
+- **Added songs to the folder?** Open that playlist and choose **⋯ → Refresh from Dropbox** (or **Refresh from Google Drive**). New songs are added, deleted ones are taken out, and any songs you renamed keep their names.
+- The equalizer, skipping ahead and everything else work the same as with songs on your computer.
+
 ## Using it
 - Click **+** next to the playlist name, or drag songs and folders into the playlist.
 - Click the playlist name to switch playlists or to create, rename and delete them.
@@ -49,7 +68,7 @@ The EXE runs on its own, with no installer. Windows may show a blue **"Windows p
 - The expand button at the top (⌃⌘F on Mac, F11 on Windows) opens the big view: player on the left, playlist on the right with format, size and length, and a full-width seek bar. Click it again for the small player.
 - **↺10 / ↻10** skip back or ahead 10 seconds; so do the **← / →** arrow keys.
 - Hover over the seek bar to see the time at that spot.
-- **+ → Add Link…** adds a song from a share link (Dropbox, Google Drive, OneDrive, or any direct link to an MP3, WAV or similar file). It's named after the file, you can rename it, and it's saved on your computer after the first play so the equalizer works. If the file is deleted or unshared, the song turns red and PocketPlayer offers to remove it. Music sites like SoundCloud or Spotify aren't supported.
+- **+ → Add Link…** also adds a single song from a share link (Dropbox, Google Drive, OneDrive, or any direct link to an MP3, WAV or similar file). It streams like the folder songs and is named after the file; you can rename it. If the file is deleted or unshared, the song turns red and PocketPlayer offers to remove it. Music sites like SoundCloud or Spotify aren't supported.
 - **Space** plays and pauses. ⌘← / ⌘→ (Ctrl on Windows) go to the previous and next song.
 
 ## Building from source
